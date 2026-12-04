@@ -41,5 +41,10 @@
   "nombre": "Sumly",
   "texto": "A real calculator with a hidden trick mode for magicians, plus phone tricks and card tutorials. Free, no ads, offline.",
   "web": true
+ },
+ "sky-hours": {
+  "nombre": "Sky Hours",
+  "texto": "A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.",
+  "web": true
  }
 }
