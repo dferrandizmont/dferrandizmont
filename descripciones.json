@@ -45,7 +45,8 @@
   "sky-hours": {
     "nombre": "Sky Hours",
     "texto": "A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.",
-    "web": true
+    "web": true,
+    "descarga": "https://play.google.com/store/apps/details?id=es.skyhours.app"
   },
   "pastelia-app": {
     "nombre": "Pastelia",
