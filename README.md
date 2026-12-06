@@ -22,7 +22,7 @@ going through Home Assistant.
 <br><br>
 <b><a href="https://github.com/dferrandizmont/sky-hours">Sky Hours</a></b><br>
 A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.<br><br>
-<sub><a href="https://github.com/dferrandizmont/sky-hours/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sky-hours">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://skyhours.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.skyhours.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sky-hours">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://skyhours.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
