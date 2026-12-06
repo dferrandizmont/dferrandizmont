@@ -1,50 +1,56 @@
 {
- "ley-al-blanco": {
-  "nombre": "Ley al Blanco",
-  "texto": "Study app for Spain's firearms licence theory exam, with all 423 official questions.",
-  "web": true
- },
- "turnly": {
-  "nombre": "Turnly",
-  "texto": "Shift calendar for people who work shifts, with your next shift at a glance.",
-  "web": true
- },
- "sonoglitch": {
-  "nombre": "Sonoglitch",
-  "texto": "A camera where sound, light and motion distort the photo in real time.",
-  "web": true
- },
- "mochila": {
-  "nombre": "Mochila",
-  "texto": "School messages turned into the family agenda: what to bring, who picks up, activities and payments.",
-  "codigo": false,
-  "web": true,
-  "descarga": "https://play.google.com/apps/testing/es.lamochila.app"
- },
- "ink-lab": {
-  "nombre": "Ink Lab",
-  "texto": "Swatches and palettes for alcohol markers: find the closest marker to a photo and build palettes with the ones you own.",
-  "web": true
- },
- "gift-huddle": {
-  "nombre": "Gift Huddle",
-  "texto": "The family gift list: who gives what, occasions with a countdown and end-to-end encrypted sync between phones.",
-  "web": true,
-  "descarga": "https://play.google.com/apps/testing/es.gifthuddle.app"
- },
- "diapo": {
-  "nombre": "Diapo",
-  "texto": "A film camera with a live viewfinder: pick a film, shoot a roll that develops later, or use a disposable. No network, photos never leave the phone.",
-  "web": true
- },
- "sumly": {
-  "nombre": "Sumly",
-  "texto": "A real calculator with a hidden trick mode for magicians, plus phone tricks and card tutorials. Free, no ads, offline.",
-  "web": true
- },
- "sky-hours": {
-  "nombre": "Sky Hours",
-  "texto": "A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.",
-  "web": true
- }
+  "ley-al-blanco": {
+    "nombre": "Ley al Blanco",
+    "texto": "Study app for Spain's firearms licence theory exam, with all 423 official questions.",
+    "web": true
+  },
+  "turnly": {
+    "nombre": "Turnly",
+    "texto": "Shift calendar for people who work shifts, with your next shift at a glance.",
+    "web": true
+  },
+  "sonoglitch": {
+    "nombre": "Sonoglitch",
+    "texto": "A camera where sound, light and motion distort the photo in real time.",
+    "web": true
+  },
+  "mochila": {
+    "nombre": "Mochila",
+    "texto": "School messages turned into the family agenda: what to bring, who picks up, activities and payments.",
+    "codigo": false,
+    "web": true,
+    "descarga": "https://play.google.com/apps/testing/es.lamochila.app"
+  },
+  "ink-lab": {
+    "nombre": "Ink Lab",
+    "texto": "Swatches and palettes for alcohol markers: find the closest marker to a photo and build palettes with the ones you own.",
+    "web": true
+  },
+  "gift-huddle": {
+    "nombre": "Gift Huddle",
+    "texto": "The family gift list: who gives what, occasions with a countdown and end-to-end encrypted sync between phones.",
+    "web": true,
+    "descarga": "https://play.google.com/apps/testing/es.gifthuddle.app"
+  },
+  "diapo": {
+    "nombre": "Diapo",
+    "texto": "A film camera with a live viewfinder: pick a film, shoot a roll that develops later, or use a disposable. No network, photos never leave the phone.",
+    "web": true
+  },
+  "sumly": {
+    "nombre": "Sumly",
+    "texto": "A real calculator with a hidden trick mode for magicians, plus phone tricks and card tutorials. Free, no ads, offline.",
+    "web": true
+  },
+  "sky-hours": {
+    "nombre": "Sky Hours",
+    "texto": "A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.",
+    "web": true
+  },
+  "pastelia-app": {
+    "nombre": "Pastelia",
+    "texto": "Endless pastel wallpapers drawn on your phone, in 12 styles and your own colors. Offline, no ads.",
+    "web": true,
+    "descarga": "https://play.google.com/store/apps/details?id=es.pastelia.app"
+  }
 }
