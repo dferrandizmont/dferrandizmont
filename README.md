@@ -18,6 +18,15 @@ going through Home Assistant.
 <tr>
 <td width="50%" valign="top">
 <br>
+<a href="https://github.com/dferrandizmont/pastelia"><img src="https://raw.githubusercontent.com/dferrandizmont/pastelia/main/docs/readme/icon-512.png" width="56" height="56" alt="Pastelia"></a>
+<br><br>
+<b><a href="https://github.com/dferrandizmont/pastelia">Pastelia</a></b><br>
+Endless pastel wallpapers drawn on your phone, in 12 styles and your own colors. Offline, no ads.<br><br>
+<sub><a href="https://play.google.com/store/apps/details?id=es.pastelia.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/pastelia">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pastelia.mainshai.com">Website</a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top">
+<br>
 <a href="https://github.com/dferrandizmont/sky-hours"><img src="https://raw.githubusercontent.com/dferrandizmont/sky-hours/main/docs/readme/icon-512.png" width="56" height="56" alt="Sky Hours"></a>
 <br><br>
 <b><a href="https://github.com/dferrandizmont/sky-hours">Sky Hours</a></b><br>
@@ -25,6 +34,8 @@ A live wallpaper that paints the sky for the time of day, following the real sun
 <sub><a href="https://play.google.com/store/apps/details?id=es.skyhours.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sky-hours">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://skyhours.mainshai.com">Website</a></sub>
 <br><br>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/sumly"><img src="https://raw.githubusercontent.com/dferrandizmont/sumly/main/docs/readme/icon-512.png" width="56" height="56" alt="Sumly"></a>
@@ -34,8 +45,6 @@ A real calculator with a hidden trick mode for magicians, plus phone tricks and 
 <sub><a href="https://github.com/dferrandizmont/sumly/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sumly">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sumly.mainshai.com">Website</a></sub>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/gift-huddle"><img src="https://raw.githubusercontent.com/dferrandizmont/gift-huddle/main/docs/readme/icon-512.png" width="56" height="56" alt="Gift Huddle"></a>
@@ -45,6 +54,8 @@ The family gift list: who gives what, occasions with a countdown and end-to-end 
 <sub><a href="https://play.google.com/apps/testing/es.gifthuddle.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/gift-huddle">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gifthuddle.app">Website</a></sub>
 <br><br>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/ink-lab"><img src="https://raw.githubusercontent.com/dferrandizmont/ink-lab/main/assets/brand/png/icon-1024.png" width="56" height="56" alt="Ink Lab"></a>
@@ -54,8 +65,6 @@ Swatches and palettes for alcohol markers: find the closest marker to a photo an
 <sub><a href="https://github.com/dferrandizmont/ink-lab/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/ink-lab">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://inklab.mainshai.com">Website</a></sub>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/mochila"><img src="https://raw.githubusercontent.com/dferrandizmont/mochila/main/docs/readme/icon-512.png" width="56" height="56" alt="Mochila"></a>
@@ -65,6 +74,8 @@ School messages turned into the family agenda: what to bring, who picks up, acti
 <sub><a href="https://play.google.com/apps/testing/es.lamochila.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/mochila">Info</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://lamochila.app">Website</a></sub>
 <br><br>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/sonoglitch"><img src="https://raw.githubusercontent.com/dferrandizmont/sonoglitch/main/docs/readme/icon-512.png" width="56" height="56" alt="Sonoglitch"></a>
@@ -74,8 +85,6 @@ A camera where sound, light and motion distort the photo in real time.<br><br>
 <sub><a href="https://github.com/dferrandizmont/sonoglitch/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sonoglitch">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sonoglitch.mainshai.com">Website</a></sub>
 <br><br>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <a href="https://github.com/dferrandizmont/turnly"><img src="https://raw.githubusercontent.com/dferrandizmont/turnly/main/docs/readme/en/icon-512.png" width="56" height="56" alt="Turnly"></a>
