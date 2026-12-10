@@ -2,7 +2,8 @@
   "ley-al-blanco": {
     "nombre": "Ley al Blanco",
     "texto": "Study app for Spain's firearms licence theory exam, with all 423 official questions.",
-    "web": true
+    "web": true,
+    "perfil": false
   },
   "turnly": {
     "nombre": "Turnly",
@@ -35,7 +36,8 @@
   "diapo": {
     "nombre": "Diapo",
     "texto": "A film camera with a live viewfinder: pick a film, shoot a roll that develops later, or use a disposable. No network, photos never leave the phone.",
-    "web": true
+    "web": true,
+    "perfil": false
   },
   "sumly": {
     "nombre": "Sumly",
@@ -48,7 +50,7 @@
     "web": true,
     "descarga": "https://play.google.com/store/apps/details?id=es.skyhours.app"
   },
-  "pastelia-app": {
+  "pastelia": {
     "nombre": "Pastelia",
     "texto": "Endless pastel wallpapers drawn on your phone, in 12 styles and your own colors. Offline, no ads.",
     "web": true,

@@ -26,7 +26,7 @@ async function exists(url) {
 
 const texts = JSON.parse(readFileSync(new URL("../descripciones.json", import.meta.url), "utf8"));
 const repos = (await gh(`/users/${USER}/repos?type=owner&per_page=100&sort=created`))
-  .filter((r) => !r.fork && !r.archived && r.topics?.includes(TOPIC))
+  .filter((r) => !r.fork && !r.archived && r.topics?.includes(TOPIC) && texts[r.name]?.perfil !== false)
   .sort((a, b) => b.created_at.localeCompare(a.created_at));
 
 const cells = [];
