@@ -21,8 +21,8 @@ going through Home Assistant.
 <a href="https://github.com/dferrandizmont/pastelia"><img src="https://raw.githubusercontent.com/dferrandizmont/pastelia/main/docs/readme/icon-512.png" width="56" height="56" alt="Pastelia"></a>
 <br><br>
 <b><a href="https://github.com/dferrandizmont/pastelia">Pastelia</a></b><br>
-Endless pastel wallpapers drawn on your phone, in 12 styles and your own colors. Offline, no ads.<br><br>
-<sub><a href="https://play.google.com/store/apps/details?id=es.pastelia.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/pastelia">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pastelia.mainshai.com">Website</a></sub>
+Endless pastel wallpapers drawn on your phone, in 15 styles and your own colors. Offline, no ads.<br><br>
+<sub><a href="https://play.google.com/store/apps/details?id=es.pastelia.app">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6844732031">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/pastelia">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pastelia.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
@@ -31,7 +31,7 @@ Endless pastel wallpapers drawn on your phone, in 12 styles and your own colors.
 <br><br>
 <b><a href="https://github.com/dferrandizmont/sky-hours">Sky Hours</a></b><br>
 A live wallpaper that paints the sky for the time of day, following the real sun where you are. Offline, no ads.<br><br>
-<sub><a href="https://play.google.com/store/apps/details?id=es.skyhours.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sky-hours">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://skyhours.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.skyhours.app">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sky-hours">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://skyhours.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 </tr>
@@ -42,7 +42,7 @@ A live wallpaper that paints the sky for the time of day, following the real sun
 <br><br>
 <b><a href="https://github.com/dferrandizmont/sumly">Sumly</a></b><br>
 A real calculator with a hidden trick mode for magicians, plus phone tricks and card tutorials. Free, no ads, offline.<br><br>
-<sub><a href="https://github.com/dferrandizmont/sumly/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sumly">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sumly.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.sumly.app">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6841964201">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sumly">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sumly.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
@@ -51,7 +51,7 @@ A real calculator with a hidden trick mode for magicians, plus phone tricks and 
 <br><br>
 <b><a href="https://github.com/dferrandizmont/gift-huddle">Gift Huddle</a></b><br>
 The family gift list: who gives what, occasions with a countdown and end-to-end encrypted sync between phones.<br><br>
-<sub><a href="https://play.google.com/apps/testing/es.gifthuddle.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/gift-huddle">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gifthuddle.app">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.gifthuddle.android">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/app/id6835840931">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/gift-huddle">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gifthuddle.app">Website</a></sub>
 <br><br>
 </td>
 </tr>
@@ -62,7 +62,7 @@ The family gift list: who gives what, occasions with a countdown and end-to-end 
 <br><br>
 <b><a href="https://github.com/dferrandizmont/ink-lab">Ink Lab</a></b><br>
 Swatches and palettes for alcohol markers: find the closest marker to a photo and build palettes with the ones you own.<br><br>
-<sub><a href="https://github.com/dferrandizmont/ink-lab/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/ink-lab">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://inklab.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.inklab.app">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/app/ink-lab-marker-palettes/id6830184034">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/ink-lab">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://inklab.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
@@ -71,7 +71,7 @@ Swatches and palettes for alcohol markers: find the closest marker to a photo an
 <br><br>
 <b><a href="https://github.com/dferrandizmont/mochila">Mochila</a></b><br>
 School messages turned into the family agenda: what to bring, who picks up, activities and payments.<br><br>
-<sub><a href="https://play.google.com/apps/testing/es.lamochila.app">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/mochila">Info</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://lamochila.app">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.lamochila.android">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/mochila">Info</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://lamochila.app">Website</a></sub>
 <br><br>
 </td>
 </tr>
@@ -82,7 +82,7 @@ School messages turned into the family agenda: what to bring, who picks up, acti
 <br><br>
 <b><a href="https://github.com/dferrandizmont/sonoglitch">Sonoglitch</a></b><br>
 A camera where sound, light and motion distort the photo in real time.<br><br>
-<sub><a href="https://github.com/dferrandizmont/sonoglitch/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sonoglitch">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sonoglitch.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.sonoglitch.android">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/sonoglitch">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://sonoglitch.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
@@ -91,7 +91,7 @@ A camera where sound, light and motion distort the photo in real time.<br><br>
 <br><br>
 <b><a href="https://github.com/dferrandizmont/turnly">Turnly</a></b><br>
 Shift calendar for people who work shifts, with your next shift at a glance.<br><br>
-<sub><a href="https://github.com/dferrandizmont/turnly/releases">Download</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/turnly">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://turnly.mainshai.com">Website</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=es.turnly.app">Google Play</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://apps.apple.com/es/app/turnly-cuadrante-de-turnos/id6832554552">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/turnly">Source</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://turnly.mainshai.com">Website</a></sub>
 <br><br>
 </td>
 </tr>

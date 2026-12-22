@@ -42,9 +42,12 @@ for (const r of repos) {
   const [release] = await gh(`/repos/${r.full_name}/releases?per_page=1`);
   const own0 = texts[r.name] ?? {};
   const links = [`<a href="${r.html_url}">${own0.codigo === false ? "Info" : "Source"}</a>`];
-  // "descarga" in descripciones.json overrides the releases page (apps without a public APK).
-  if (own0.descarga) links.unshift(`<a href="${own0.descarga}">Download</a>`);
-  else if (release) links.unshift(`<a href="${r.html_url}/releases">Download</a>`);
+  // "play" and "appstore" in descripciones.json link to the stores; an app in no store links to its releases page.
+  const stores = [];
+  if (own0.play) stores.push(`<a href="${own0.play}">Google Play</a>`);
+  if (own0.appstore) stores.push(`<a href="${own0.appstore}">App Store</a>`);
+  if (!stores.length && release) stores.push(`<a href="${r.html_url}/releases">Download</a>`);
+  links.unshift(...stores);
   // Only apps marked "web": true; a repo homepage alone (e.g. a Pages privacy site) is not a website.
   if (own0.web === true && r.homepage) links.push(`<a href="${r.homepage}">Website</a>`);
   const own = texts[r.name] ?? {};
