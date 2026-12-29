@@ -21,8 +21,8 @@ going through Home Assistant.
 <a href="https://github.com/dferrandizmont/historias-turbias"><img src="https://raw.githubusercontent.com/dferrandizmont/historias-turbias/main/docs/readme/icon-512.png" width="56" height="56" alt="Historias Turbias"></a>
 <br><br>
 <b><a href="https://github.com/dferrandizmont/historias-turbias">Historias Turbias</a></b><br>
-Yes-or-no mystery riddles to play solo or in a group. Information, screenshots and feedback; the app's code is not public. Free, no ads.<br><br>
-<sub><a href="https://github.com/dferrandizmont/historias-turbias">Source</a></sub>
+Yes-or-no mystery riddles to play solo or in a group: 161 illustrated cases, in English and Spanish. Free, no ads, offline.<br><br>
+<sub><a href="https://apps.apple.com/app/id6851756718">App Store</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dferrandizmont/historias-turbias">Info</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://historiasturbias.com">Website</a></sub>
 <br><br>
 </td>
 <td width="50%" valign="top">
