@@ -65,5 +65,12 @@
     "web": true,
     "play": "https://play.google.com/store/apps/details?id=es.pastelia.app",
     "appstore": "https://apps.apple.com/app/id6844732031"
+  },
+  "historias-turbias": {
+    "nombre": "Historias Turbias",
+    "texto": "Yes-or-no mystery riddles to play solo or in a group: 161 illustrated cases, in English and Spanish. Free, no ads, offline.",
+    "codigo": false,
+    "web": true,
+    "appstore": "https://apps.apple.com/app/id6851756718"
   }
 }
